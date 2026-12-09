@@ -1,0 +1,43 @@
+
+@import "tailwindcss";
+
+:root {
+  --background: #f4f7f6;
+  --foreground: #123047;
+  --primary: #0f766e;
+  --primary-dark: #115e59;
+  --accent: #f59e0b;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+a,
+input {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #0f766e;
+  outline-offset: 3px;
+}
+
+input[type="search"]::-webkit-search-cancel-button {
+  display: none;
+}
+
+::selection {
+  background: #99f6e4;
+  color: #134e4a;
+}
